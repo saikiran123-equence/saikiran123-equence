@@ -30,8 +30,7 @@ I'm a DevOps Engineer passionate about building reliable, scalable, and automate
 
 - ✅ AWS Solutions Architect Associate
 - ✅ Master Kubernetes
-- ✅ Build real-world DevOps projects
-- ✅ Prepare for International DevOps Opportunities
+- ✅ Build real-world DevOps projects.
 
 ## 📫 Connect With Me
 
