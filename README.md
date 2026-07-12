@@ -1,16 +1,38 @@
-## Hi there 👋
+# 👋 Hi, I'm Sai Kiran M.B
 
-<!--
-**saikiran123-equence/saikiran123-equence** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 DevOps Engineer | Linux | Docker | Jenkins | Kubernetes
 
-Here are some ideas to get you started:
+I'm a DevOps Engineer passionate about building reliable, scalable, and automated infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Currently working on:
+- Linux Administration
+- Docker & Containerization
+- Jenkins CI/CD
+- Kubernetes
+- Nginx
+- Monitoring & Observability
+- Shell Scripting
+
+## 🛠️ Tech Stack
+
+- 🐧 Linux
+- 🐳 Docker
+- ☸️ Kubernetes
+- ⚙️ Jenkins
+- 🌐 Nginx
+- 🔀 Git & GitHub
+- 📜 Shell Scripting
+- 📊 Grafana
+- 🔍 Prometheus
+- ☁️ Learning AWS Cloud
+
+## 🎯 Current Goals
+
+- ✅ AWS Solutions Architect Associate
+- ✅ Master Kubernetes
+- ✅ Build real-world DevOps projects
+- ✅ Prepare for International DevOps Opportunities
+
+## 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/sai-kiran-m-b-40186a351
